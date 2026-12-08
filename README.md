@@ -10,7 +10,6 @@ Freelance full-stack developer. I work with **TypeScript, Vue, Python and Rust**
 ## Open source
 
 - **[flaschenpost-api](https://github.com/dantio/flaschenpost-api)** – unofficial Python client for the flaschenpost.de API: delivery area, catalog, prices and unit prices. No account, no token.
-- **[html2pdfmake](https://github.com/dantio/html2pdfmake)** – parse HTML into content for pdfmake.
 
 ## Contact
 
