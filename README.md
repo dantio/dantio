@@ -1,9 +1,10 @@
 # Hi, I'm Daniil 👋
 
-Product engineer with 15+ years of full-stack experience.
+Product engineer with 15+ years in web development.
 I take products from the first idea to production: product decisions,
-code, infrastructure, deployment, and AI agents that do the work
-in the background.
+code, infrastructure and deployment. I scale development with AI agents.
+
+**Core stack:** Vue · TypeScript · PostgreSQL
 
 I have used Claude Code since its first version. Today I spend less time
 on which language to use and more time on what to build and why.
