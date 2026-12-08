@@ -7,7 +7,7 @@ code, infrastructure and deployment. I scale development with AI agents.
 **Core stack:** Vue · TypeScript · PostgreSQL
 
 I have used Claude Code since its first version. Today I spend less time
-on which language to use and more time on what to build and why.
+on code details and more time on what to build and why.
 
 ## What I can do for you
 
