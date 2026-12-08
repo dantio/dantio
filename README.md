@@ -2,6 +2,12 @@
 
 Freelance full-stack developer. I work with **TypeScript, Vue, Python and Rust**.
 
+## What I'm working on
+
+- **[keepthescore.com](https://keepthescore.com)** – online scoreboards for any sport, with live updates, OBS streaming overlays and TV displays.
+- **[leaderboarded.com](https://leaderboarded.com)** – a leaderboard maker for competitions, sales teams, classrooms and sports.
+- **[rise.global](https://rise.global)** – live tournament brackets: enter a result, and the winner advances on every screen at once.
+
 ## What I'm building
 
 - **[Knorky](https://knorky.com)** – time tracking for freelancers and self-employed people. A local-first desktop app (Vue + Tauri) that works offline, with optional sync. Bill your hours per client via CSV or Lexware.
